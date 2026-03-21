@@ -2,14 +2,14 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "yourdockerhubusername/java-app"
+        DOCKER_IMAGE = "kirannani732/java-app"
     }
 
     stages {
 
         stage('Clone Code') {
             steps {
-                git 'https://github.com/yourusername/java-cicd-demo.git'
+                git 'https://github.com/kirannani732/java-cicd-demo.git'
             }
         }
 
