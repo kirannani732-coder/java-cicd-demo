@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: java-app
-        image: YOUR_DOCKER_USERNAME/java-app
+        image: kirannani732/java-ap
         ports:
         - containerPort: 8080
